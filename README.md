@@ -1,0 +1,41 @@
+<sub>BORA SARANG&nbsp;&nbsp;·&nbsp;&nbsp;INDEPENDENT DEVELOPER</sub>
+
+# Small, quiet apps for the Mac.
+
+I'm Bora Sarang. Making the apps I need through AI-assisted vibe coding is my hobby — menu bar companions, a solitaire collection, and small fixes for everyday friction. If something here is useful to you, try it.
+
+<sub>필요한 앱을 AI와 함께 바이브 코딩으로 만들어 쓰는 것이 취미입니다.<br>필요하신 앱이 있다면 한 번 사용해 보세요.</sub>
+
+---
+
+<sub><strong>SELECTED WORK</strong></sub>
+
+<img src="assets/ago.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="AGO icon"> **AGO** &nbsp;·&nbsp; <sub>SWIFT</sub>
+<sub>A downloaded Mac app won't open? One drag and it's ready to launch.</sub><br clear="left">
+
+<img src="assets/apexkey.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="ApexKey icon"> **ApexKey** &nbsp;·&nbsp; <sub>SWIFT</sub>
+<sub>A menu bar launcher that triggers any app's menu command with a shortcut.</sub><br clear="left">
+
+<img src="assets/quickheadline.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="QuickHeadline icon"> **QuickHeadline** &nbsp;·&nbsp; <sub>SWIFT</sub>
+<sub>A calm menu bar reader for Japanese and English stories.</sub><br clear="left">
+
+<img src="assets/ms-solitaire.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="MS-Solitaire icon"> **MS-Solitaire** &nbsp;·&nbsp; <sub>SWIFTUI</sub>
+<sub>Five classic solitaire games, daily challenges, and 80 collection goals.</sub><br clear="left">
+
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub><strong>NOW</strong></sub><br>
+<sub>Polishing MS-Solitaire and a few smaller menu bar tools. New releases land on GitHub.</sub>
+</td>
+<td width="50%" valign="top">
+<sub><strong>ELSEWHERE</strong></sub><br>
+<sub><a href="https://github.com/BoraSarang">GitHub</a> &nbsp;·&nbsp; github.com/BoraSarang<br>
+<a href="mailto:leeborasarang@gmail.com">Email</a> &nbsp;·&nbsp; leeborasarang@gmail.com</sub>
+</td>
+</tr>
+</table>
+
+<sub>1,714 CONTRIBUTIONS&nbsp;&nbsp;·&nbsp;&nbsp;16 PUBLIC REPOSITORIES&nbsp;&nbsp;·&nbsp;&nbsp;LAST UPDATED DEC 2026</sub>
