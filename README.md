@@ -10,10 +10,10 @@ I'm Bora Sarang. Making the apps I need through AI-assisted vibe coding is my ho
 
 <sub><strong>SELECTED WORK</strong></sub>
 
-<a href="https://github.com/BoraSarang/AGO"><img src="assets/ago.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="AGO icon"></a> **[AGO](https://github.com/BoraSarang/AGO)** &nbsp;·&nbsp; <sub>SWIFT</sub><br>
+<a href="https://github.com/BoraSarang/AGO"><img src="assets/ago.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="AGO icon"></a> **[AGO](https://github.com/BoraSarang/AGO)** &nbsp;·&nbsp; <sub>SWIFT</sub> &nbsp;·&nbsp; <sub><a href="https://borasarang.github.io/AGO/">SITE ↗</a></sub><br>
 <sub>A downloaded Mac app won't open? One drag and it's ready to launch.</sub><br clear="left">
 
-<a href="https://github.com/BoraSarang/ApexKey"><img src="assets/apexkey.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="ApexKey icon"></a> **[ApexKey](https://github.com/BoraSarang/ApexKey)** &nbsp;·&nbsp; <sub>SWIFT</sub><br>
+<a href="https://github.com/BoraSarang/ApexKey"><img src="assets/apexkey.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="ApexKey icon"></a> **[ApexKey](https://github.com/BoraSarang/ApexKey)** &nbsp;·&nbsp; <sub>SWIFT</sub> &nbsp;·&nbsp; <sub><a href="https://borasarang.github.io/ApexKey/">SITE ↗</a></sub><br>
 <sub>A menu bar launcher that triggers any app's menu command with a shortcut.</sub><br clear="left">
 
 <a href="https://github.com/BoraSarang/QuickHeadline"><img src="assets/quickheadline.png" width="48" height="48" align="left" hspace="14" vspace="2" alt="QuickHeadline icon"></a> **[QuickHeadline](https://github.com/BoraSarang/QuickHeadline)** &nbsp;·&nbsp; <sub>SWIFT</sub><br>
